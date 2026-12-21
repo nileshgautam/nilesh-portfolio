@@ -242,9 +242,8 @@ function Hero() {
             <span className="typing-line" />
             {profile.role}
           </h2>
-          <p className="hero-desc reveal">
-            {profile.summary} {profile.summarySecondary}
-          </p>
+          <p className="hero-desc reveal">{profile.summary}</p>
+          <p className="hero-desc hero-desc-sub reveal">{profile.summarySecondary}</p>
           <div className="hero-actions reveal">
             <button className="btn btn-primary" onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}>
               View my work <Icon name="arrow" size={17} />
@@ -347,6 +346,7 @@ function About() {
           <div className="about-copy reveal">
             <p>{profile.summary}</p>
             <p>{profile.summarySecondary}</p>
+            <p className="about-philosophy">{profile.philosophy}</p>
             <div className="about-info">
               <div className="info-item">
                 <Icon name="pin" size={18} />
@@ -365,15 +365,18 @@ function About() {
           <div className="about-panel reveal">
             <div className="panel-header">
               <span className="panel-dot" />
-              <span>💡 Key highlights</span>
+              <span>💡 What I bring</span>
             </div>
             <ul className="about-list">
               {backendHighlights.map((item, index) => (
-                <li key={item}><span>{String(index + 1).padStart(2, '0')}</span> {item}</li>
+                <li key={item.label}>
+                  <span>{String(index + 1).padStart(2, '0')}</span>
+                  <div><strong>{item.label}:</strong> {item.text}</div>
+                </li>
               ))}
             </ul>
             <div className="focus-block">
-              <span className="focus-label">🚀 Currently focused on</span>
+              <span className="focus-label">🚀 What I&apos;m sharpening now</span>
               <div className="focus-tags">
                 {focusAreas.map((area) => (
                   <span key={area}>{area}</span>
@@ -548,7 +551,7 @@ function Contact() {
           <span className="section-eyebrow">06 / Get in touch</span>
           <h2 className="contact-title">Let&apos;s build something <span className="gradient-text">great</span> together.</h2>
           <p className="contact-copy">
-            {profile.availability}. Whether it&apos;s a challenging backend project or a great team — let&apos;s talk.
+            {profile.contactPrompt}
           </p>
           <div className="contact-actions">
             <a className="btn btn-primary" href={`mailto:${profile.email}`}>

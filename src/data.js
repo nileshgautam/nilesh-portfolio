@@ -9,25 +9,43 @@ export const profile = {
   linkedin: 'https://linkedin.com/in/nilesh-gautam-95b023108/',
   github: 'https://github.com/nileshgautam',
   resume: '/Nilesh_Kumar_Gautam_Resume.pdf',
-  availability: 'Open to exciting backend opportunities and challenging projects',
-  summary:
-    'Backend Engineer with 7+ years of experience building scalable, secure, and high-performance web applications.',
+  availability: 'Open to backend roles and challenging projects',
+  summary: 'I build backend systems that stay fast, secure and reliable as they grow.',
   summarySecondary:
-    'I specialize in designing RESTful APIs, optimizing database performance, and integrating complex third-party systems across fintech, CRM, and real-time platforms. I enjoy solving complex backend problems and building systems that scale efficiently.',
+    "For 7+ years, I've turned complex requirements into scalable web applications across fintech, CRM and real-time platforms, from clean RESTful APIs to tricky third-party integrations.",
+  philosophy:
+    'I enjoy taking a slow, tangled or hard-to-scale problem and turning it into something clean and dependable.',
+  contactPrompt: "Have a challenging backend project or role in mind? Let's talk.",
 }
 
 export const backendHighlights = [
-  'Designed and developed scalable backend systems using Node.js, Laravel, and MySQL',
-  'Built secure authentication systems (JWT, OAuth) with role-based access control',
-  'Integrated payment gateways (Stripe) and financial verification APIs',
-  'Optimized database queries, improving performance and reducing response time',
-  'Developed real-time systems using WebSockets',
+  {
+    label: 'Scalable architecture',
+    text: 'Backend systems built with Node.js, Laravel and MySQL',
+  },
+  {
+    label: 'Security',
+    text: 'JWT and OAuth authentication with role-based access control',
+  },
+  {
+    label: 'Payments and fintech',
+    text: 'Stripe and financial verification API integrations',
+  },
+  {
+    label: 'Performance',
+    text: 'Optimized database queries that cut response times',
+  },
+  {
+    label: 'Real-time experiences',
+    text: 'Live features powered by WebSockets',
+  },
 ]
 
 export const focusAreas = [
-  'System Design & Scalable Architecture',
-  'Backend Performance Optimization',
-  'Modern Backend Practices',
+  'System design',
+  'Scalable architecture',
+  'Performance optimization',
+  'Modern backend practices',
 ]
 
 export const stats = [
