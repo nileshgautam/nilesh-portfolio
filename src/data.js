@@ -301,17 +301,17 @@ export const education = {
 
 export const certifications = [
   {
-    title: "SQL — Complete Developer's Guide",
+    title: "SQL — The Complete Developer's Guide (MySQL, PostgreSQL)",
     issuer: 'Udemy',
-    period: 'Jan 2023',
+    period: 'Completed 23 Jan 2023',
     description: 'Advanced SQL, query optimization, indexing, transactions and database design with MySQL & PostgreSQL.',
+    url: 'https://www.udemy.com/certificate/UC-92da21c2-fa38-4c9c-a394-def370bdb2ed/',
   },
   {
     title: 'Object Oriented PHP & MVC',
     issuer: 'Udemy',
     period: 'Completed 13 Oct 2026',
-    description: 'Instructor: Brad Traversy · 6.5 hours · 44 lectures. Object-oriented PHP and MVC architecture.',
+    description: 'Instructor: Brad Traversy · Object-oriented PHP and MVC architecture.',
     url: 'https://www.udemy.com/certificate/UC-4f40dd80-16a9-4962-917a-cddc8f536191/',
-    image: '/certificates/object-oriented-php-mvc.png',
   },
 ]
