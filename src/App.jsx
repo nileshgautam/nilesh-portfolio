@@ -608,7 +608,6 @@ function Footer() {
           <a href={`mailto:${profile.email}`} aria-label="Email"><Icon name="mail" size={17} /></a>
           <a href={profile.resume} target="_blank" rel="noreferrer" aria-label="Resume"><Icon name="download" size={17} /></a>
         </div>
-        <span>Built with React + Vite</span>
       </div>
     </footer>
   )
