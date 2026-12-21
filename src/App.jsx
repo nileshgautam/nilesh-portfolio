@@ -1,8 +1,10 @@
 import { useEffect, useState } from 'react'
 import {
+  backendHighlights,
   certifications,
   education,
   experience,
+  focusAreas,
   profile,
   projectFilters,
   projects,
@@ -230,7 +232,7 @@ function Hero() {
         <div className="hero-copy">
           <div className="availability reveal">
             <span className="pulse-dot" />
-            Open to new opportunities
+            {profile.availability}
           </div>
           <p className="hero-eyebrow reveal">Hi, I&apos;m</p>
           <h1 className="hero-name reveal">
@@ -241,8 +243,7 @@ function Hero() {
             {profile.role}
           </h2>
           <p className="hero-desc reveal">
-            I build scalable, secure web applications — from RESTful APIs and microservices to polished
-            frontends. 7+ years turning complex business needs into reliable software.
+            {profile.summary} {profile.summarySecondary}
           </p>
           <div className="hero-actions reveal">
             <button className="btn btn-primary" onClick={() => document.getElementById('projects')?.scrollIntoView({ behavior: 'smooth' })}>
@@ -285,11 +286,11 @@ function Hero() {
               <code>
                 <span className="c-purple">const</span> developer = <span className="c-yellow">{'{'}</span>{'\n'}
                 {'  '}name: <span className="c-green">&apos;Nilesh Kumar Gautam&apos;</span>,{'\n'}
-                {'  '}role: <span className="c-green">&apos;Lead Software Engineer&apos;</span>,{'\n'}
+                {'  '}role: <span className="c-green">&apos;Backend Engineer&apos;</span>,{'\n'}
                 {'  '}experience: <span className="c-orange">&apos;7+ years&apos;</span>,{'\n'}
-                {'  '}stack: [<span className="c-green">&apos;Node.js&apos;</span>, <span className="c-green">&apos;React&apos;</span>,{'\n'}
-                {'    '}<span className="c-green">&apos;PHP&apos;</span>, <span className="c-green">&apos;AWS&apos;</span>, <span className="c-green">&apos;Docker&apos;</span>],{'\n'}
-                {'  '}status: <span className="c-green">&apos;building things&apos;</span>{'\n'}
+                {'  '}stack: [<span className="c-green">&apos;Node.js&apos;</span>, <span className="c-green">&apos;Laravel&apos;</span>,{'\n'}
+                {'    '}<span className="c-green">&apos;MySQL&apos;</span>, <span className="c-green">&apos;WebSockets&apos;</span>, <span className="c-green">&apos;Stripe&apos;</span>],{'\n'}
+                {'  '}status: <span className="c-green">&apos;scaling systems&apos;</span>{'\n'}
                 <span className="c-yellow">{'};'}</span>
               </code>
             </pre>
@@ -337,7 +338,11 @@ function About() {
   return (
     <section id="about" className="section">
       <div className="container">
-        <SectionHeading eyebrow="01 / About me" title="Building software that scales." />
+        <SectionHeading
+          eyebrow="01 / About me"
+          title="Building software that scales."
+          description="Backend engineer focused on scalable architecture, secure APIs, and high-performance systems."
+        />
         <div className="about-grid">
           <div className="about-copy reveal">
             <p>{profile.summary}</p>
@@ -360,15 +365,21 @@ function About() {
           <div className="about-panel reveal">
             <div className="panel-header">
               <span className="panel-dot" />
-              <span>What I bring</span>
+              <span>💡 Key highlights</span>
             </div>
             <ul className="about-list">
-              <li><span>01</span> End-to-end ownership — from architecture to deployment</li>
-              <li><span>02</span> Performance tuning, indexing and schema optimization</li>
-              <li><span>03</span> Secure APIs with JWT, RBAC and production-grade practices</li>
-              <li><span>04</span> Cloud-native delivery with AWS, Docker and CI/CD</li>
-              <li><span>05</span> Agile collaboration with cross-functional teams</li>
+              {backendHighlights.map((item, index) => (
+                <li key={item}><span>{String(index + 1).padStart(2, '0')}</span> {item}</li>
+              ))}
             </ul>
+            <div className="focus-block">
+              <span className="focus-label">🚀 Currently focused on</span>
+              <div className="focus-tags">
+                {focusAreas.map((area) => (
+                  <span key={area}>{area}</span>
+                ))}
+              </div>
+            </div>
           </div>
         </div>
       </div>
@@ -537,7 +548,7 @@ function Contact() {
           <span className="section-eyebrow">06 / Get in touch</span>
           <h2 className="contact-title">Let&apos;s build something <span className="gradient-text">great</span> together.</h2>
           <p className="contact-copy">
-            Have a project, an opportunity, or just want to connect? I&apos;d love to hear from you.
+            {profile.availability}. Whether it&apos;s a challenging backend project or a great team — let&apos;s talk.
           </p>
           <div className="contact-actions">
             <a className="btn btn-primary" href={`mailto:${profile.email}`}>

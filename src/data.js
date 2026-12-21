@@ -1,19 +1,34 @@
 export const profile = {
   name: 'Nilesh Kumar Gautam',
   initials: 'NG',
-  role: 'Lead Software Engineer',
-  subtitle: 'Full Stack · MERN Stack · Node.js · AWS',
+  role: 'Lead Software Engineer · Backend Engineer',
+  subtitle: 'Node.js · Laravel · MySQL · System Design',
   location: 'Noida, UP, India',
   email: 'ngautam18@gmail.com',
   phone: '+91 9167248154',
   linkedin: 'https://linkedin.com/in/nilesh-gautam-95b023108/',
   github: 'https://github.com/nileshgautam',
   resume: '/Nilesh_Kumar_Gautam_Resume.pdf',
+  availability: 'Open to exciting backend opportunities and challenging projects',
   summary:
-    'Lead Software Engineer and Full Stack Developer with 7+ years of experience designing, developing and deploying scalable web applications and enterprise-grade solutions. Strong expertise in system design, RESTful APIs, microservices and cloud-native applications, with a focus on scalability, security and performance optimization.',
+    'Backend Engineer with 7+ years of experience building scalable, secure, and high-performance web applications.',
   summarySecondary:
-    'Hands-on experience with MySQL, PostgreSQL, MongoDB, AWS, Docker and CI/CD pipelines. Comfortable working in Agile/Scrum teams, collaborating with cross-functional stakeholders to deliver high-quality, business-driven software.',
+    'I specialize in designing RESTful APIs, optimizing database performance, and integrating complex third-party systems across fintech, CRM, and real-time platforms. I enjoy solving complex backend problems and building systems that scale efficiently.',
 }
+
+export const backendHighlights = [
+  'Designed and developed scalable backend systems using Node.js, Laravel, and MySQL',
+  'Built secure authentication systems (JWT, OAuth) with role-based access control',
+  'Integrated payment gateways (Stripe) and financial verification APIs',
+  'Optimized database queries, improving performance and reducing response time',
+  'Developed real-time systems using WebSockets',
+]
+
+export const focusAreas = [
+  'System Design & Scalable Architecture',
+  'Backend Performance Optimization',
+  'Modern Backend Practices',
+]
 
 export const stats = [
   { value: '7+', label: 'Years of experience' },
