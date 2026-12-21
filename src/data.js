@@ -292,7 +292,7 @@ export const projectFilters = [
 
 export const currentEducation = {
   degree: 'MCA — Master of Computer Applications',
-  school: 'Pursuing',
+  school: 'Mangalayatan University',
   period: 'In progress',
   description: 'Currently pursuing postgraduate studies in computer applications.',
   status: 'Pursuing',
