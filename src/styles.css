@@ -377,7 +377,7 @@ ul {
   flex-wrap: wrap;
 }
 
-.hero-socials > a:not(.hero-email) {
+.hero-socials > a {
   display: grid;
   place-items: center;
   width: 38px;
@@ -388,27 +388,10 @@ ul {
   transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
 }
 
-.hero-socials > a:not(.hero-email):hover {
+.hero-socials > a:hover {
   color: var(--cyan);
   border-color: var(--cyan);
   transform: translateY(-2px);
-}
-
-.social-divider {
-  width: 1px;
-  height: 22px;
-  background: var(--border-strong);
-  margin-inline: 6px;
-}
-
-.hero-email {
-  font-size: 13px;
-  color: var(--muted);
-  transition: color 0.2s ease;
-}
-
-.hero-email:hover {
-  color: var(--cyan);
 }
 
 .hero-visual {

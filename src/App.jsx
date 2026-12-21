@@ -266,10 +266,6 @@ function Hero() {
             <a href={`tel:${profile.phone.replace(/\s/g, '')}`} aria-label="Phone">
               <Icon name="phone" size={18} />
             </a>
-            <span className="social-divider" />
-            <a href={`mailto:${profile.email}`} className="hero-email">
-              {profile.email}
-            </a>
           </div>
         </div>
 
