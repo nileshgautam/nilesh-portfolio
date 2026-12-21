@@ -290,6 +290,14 @@ export const projectFilters = [
   { id: 'php', label: 'PHP / CodeIgniter' },
 ]
 
+export const currentEducation = {
+  degree: 'MCA — Master of Computer Applications',
+  school: 'Pursuing',
+  period: 'In progress',
+  description: 'Currently pursuing postgraduate studies in computer applications.',
+  status: 'Pursuing',
+}
+
 export const education = {
   degree: 'Bachelor in Computer Application (BCA)',
   school: 'UPRTOU Prayagraj, UP, India',

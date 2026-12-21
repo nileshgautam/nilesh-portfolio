@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react'
 import {
   backendHighlights,
   certifications,
+  currentEducation,
   education,
   experience,
   focusAreas,
@@ -516,6 +517,16 @@ function Education() {
       <div className="container">
         <SectionHeading eyebrow="05 / Learning" title="Education & certifications." />
         <div className="edu-grid">
+          <article className="edu-card reveal">
+            <span className="edu-icon purple"><Icon name="cap" size={23} /></span>
+            <div className="edu-body">
+              <span className="edu-period">{currentEducation.period}</span>
+              <h3>{currentEducation.degree}</h3>
+              <p className="edu-school">{currentEducation.school}</p>
+              <p className="edu-desc">{currentEducation.description}</p>
+            </div>
+            <span className="edu-status">{currentEducation.status}</span>
+          </article>
           <article className="edu-card reveal">
             <span className="edu-icon"><Icon name="cap" size={23} /></span>
             <div className="edu-body">

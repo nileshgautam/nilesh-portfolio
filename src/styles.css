@@ -1163,6 +1163,19 @@ ul {
   color: var(--purple);
 }
 
+.edu-status {
+  align-self: flex-start;
+  flex-shrink: 0;
+  padding: 5px 11px;
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 600;
+  color: var(--purple);
+  background: rgba(167, 139, 250, 0.1);
+  border: 1px solid rgba(167, 139, 250, 0.25);
+  border-radius: 999px;
+}
+
 .cert-link {
   display: inline-flex;
   align-items: center;
