@@ -1163,6 +1163,45 @@ ul {
   color: var(--purple);
 }
 
+.cert-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--cyan);
+  transition: gap 0.2s ease, color 0.2s ease;
+}
+
+.cert-link:hover {
+  gap: 10px;
+  color: var(--text);
+}
+
+.cert-thumb-link {
+  display: block;
+  flex-shrink: 0;
+  align-self: center;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  transition: transform 0.25s ease, border-color 0.25s ease;
+}
+
+.cert-thumb-link:hover {
+  transform: translateY(-3px) scale(1.02);
+  border-color: var(--cyan);
+}
+
+.cert-thumb {
+  display: block;
+  width: 120px;
+  height: 84px;
+  object-fit: cover;
+  object-position: top center;
+}
+
 /* ---------- Contact ---------- */
 .contact-card {
   position: relative;
@@ -1422,6 +1461,11 @@ ul {
   .edu-icon {
     width: 40px;
     height: 40px;
+  }
+
+  .cert-thumb {
+    width: 88px;
+    height: 62px;
   }
 
   .contact-card {

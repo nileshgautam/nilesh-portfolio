@@ -533,7 +533,17 @@ function Education() {
                 <span className="edu-period">{cert.issuer} · {cert.period}</span>
                 <h3>{cert.title}</h3>
                 <p className="edu-desc">{cert.description}</p>
+                {cert.url && (
+                  <a className="cert-link" href={cert.url} target="_blank" rel="noreferrer">
+                    <Icon name="external" size={14} /> Verify certificate
+                  </a>
+                )}
               </div>
+              {cert.image && (
+                <a className="cert-thumb-link" href={cert.url} target="_blank" rel="noreferrer" aria-label={`View ${cert.title} certificate`}>
+                  <img className="cert-thumb" src={cert.image} alt={`${cert.title} certificate`} />
+                </a>
+              )}
             </article>
           ))}
         </div>

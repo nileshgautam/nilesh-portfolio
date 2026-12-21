@@ -306,4 +306,12 @@ export const certifications = [
     period: 'Jan 2023',
     description: 'Advanced SQL, query optimization, indexing, transactions and database design with MySQL & PostgreSQL.',
   },
+  {
+    title: 'Object Oriented PHP & MVC',
+    issuer: 'Udemy',
+    period: 'Completed 13 Oct 2026',
+    description: 'Instructor: Brad Traversy · 6.5 hours · 44 lectures. Object-oriented PHP and MVC architecture.',
+    url: 'https://www.udemy.com/certificate/UC-4f40dd80-16a9-4962-917a-cddc8f536191/',
+    image: '/certificates/object-oriented-php-mvc.png',
+  },
 ]
